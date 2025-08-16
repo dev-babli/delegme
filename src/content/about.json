@@ -1,0 +1,55 @@
+{
+  "intro": "We're a full-service digital creative agency that brings your vision to life through stunning visuals, powerful websites, and compelling content.",
+  "pillars": [
+    {
+      "title": "Creative Excellence",
+      "description": "Every project starts with a creative vision. Our team of photographers, designers, developers, and writers work together to create something truly exceptional that stands out in the digital landscape.",
+      "icon": "creative"
+    },
+    {
+      "title": "Technical Expertise", 
+      "description": "Beautiful creative work needs solid technical foundation. We combine artistic vision with cutting-edge technology to deliver websites, apps, and digital experiences that perform flawlessly.",
+      "icon": "technical"
+    },
+    {
+      "title": "Full-Service Approach",
+      "description": "Why work with multiple agencies when you can have everything under one roof? From initial concept to final delivery, we handle every aspect of your digital presence with seamless coordination.",
+      "icon": "service"
+    }
+  ],
+  "team": [
+    {
+      "role": "Creative Direction",
+      "description": "Visionary leaders who guide projects from concept to completion"
+    },
+    {
+      "role": "Photography & Video", 
+      "description": "Professional photographers and videographers who capture your story"
+    },
+    {
+      "role": "Design & Development",
+      "description": "Talented designers and developers who build beautiful, functional experiences"
+    },
+    {
+      "role": "Content & Strategy",
+      "description": "Strategic thinkers and skilled writers who craft compelling narratives"
+    }
+  ],
+  "workingStyles": [
+    {
+      "type": "Project-Based",
+      "description": "Complete projects with defined scope, timeline, and deliverables",
+      "bestFor": "Specific campaigns, website builds, or creative productions"
+    },
+    {
+      "type": "Retainer",
+      "description": "Ongoing partnership for continuous creative and digital support",
+      "bestFor": "Growing businesses needing consistent creative output"
+    },
+    {
+      "type": "Creative Sprints",
+      "description": "Intensive 1-2 week focused sessions for rapid creative development", 
+      "bestFor": "Urgent projects, product launches, or creative breakthroughs"
+    }
+  ]
+}

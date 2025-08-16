@@ -1,0 +1,82 @@
+[
+  {
+    "id": "luxury-brand-rebrand",
+    "title": "Luxury Fashion Brand Rebrand",
+    "summary": "Complete brand transformation including photography, web design, and digital strategy",
+    "tags": ["Brand Identity", "Photography", "Web Design"],
+    "heroMedia": "/assets/images/project-luxury-hero__photographer__unsplash123.webp",
+    "results": {
+      "metric1": { "label": "Brand Recognition", "value": "+280%" },
+      "metric2": { "label": "Website Traffic", "value": "+450%" },
+      "metric3": { "label": "Social Engagement", "value": "+320%" }
+    },
+    "problem": "Established fashion brand needed a modern rebrand to appeal to younger demographics while maintaining luxury positioning.",
+    "approach": "Developed comprehensive brand identity with professional photography, custom website, and integrated digital marketing strategy.",
+    "creative": "Created sophisticated visual language with custom photography, minimalist web design, and cohesive social media presence.",
+    "gallery": [
+      "/assets/images/project-luxury-1__photographer__unsplash124.webp",
+      "/assets/images/project-luxury-2__photographer__unsplash125.webp",
+      "/assets/videos/project-luxury-demo__source126.mp4"
+    ]
+  },
+  {
+    "id": "restaurant-digital-presence",
+    "title": "Restaurant Digital Transformation",
+    "summary": "Full digital makeover with food photography, website, and social media management",
+    "tags": ["Photography", "Web Development", "Social Media"],
+    "heroMedia": "/assets/images/project-restaurant-hero__photographer__unsplash127.webp",
+    "results": {
+      "metric1": { "label": "Online Orders", "value": "+380%" },
+      "metric2": { "label": "Social Followers", "value": "+250%" },
+      "metric3": { "label": "Website Conversions", "value": "+190%" }
+    },
+    "problem": "Local restaurant chain needed professional digital presence to compete with delivery apps and attract younger customers.",
+    "approach": "Created mouth-watering food photography, built custom ordering website, and managed comprehensive social media strategy.",
+    "creative": "Developed appetizing visual content, user-friendly ordering system, and engaging social media campaigns.",
+    "gallery": [
+      "/assets/images/project-restaurant-1__photographer__unsplash128.webp",
+      "/assets/videos/project-restaurant-social__source129.mp4",
+      "/assets/images/project-restaurant-3__photographer__unsplash130.webp"
+    ]
+  },
+  {
+    "id": "tech-startup-launch",
+    "title": "Tech Startup Complete Launch",
+    "summary": "End-to-end launch including branding, website, video content, and marketing campaigns",
+    "tags": ["Brand Design", "Video Production", "Web Development"],
+    "heroMedia": "/assets/images/project-startup-hero__photographer__unsplash131.webp",
+    "results": {
+      "metric1": { "label": "App Downloads", "value": "50K+" },
+      "metric2": { "label": "Funding Raised", "value": "$2.5M" },
+      "metric3": { "label": "Media Coverage", "value": "25 outlets" }
+    },
+    "problem": "Early-stage fintech startup needed complete brand identity and digital presence to attract investors and early users.",
+    "approach": "Built brand from ground up with professional video content, modern website, and comprehensive launch campaign.",
+    "creative": "Created compelling brand story through video, sleek product demos, and investor-ready presentation materials.",
+    "gallery": [
+      "/assets/images/project-startup-1__photographer__unsplash132.webp",
+      "/assets/images/project-startup-2__photographer__unsplash133.webp",
+      "/assets/videos/project-startup-demo__source134.mp4"
+    ]
+  },
+  {
+    "id": "ecommerce-photography",
+    "title": "E-commerce Product Photography",
+    "summary": "Professional product photography and website optimization for online jewelry brand",
+    "tags": ["Product Photography", "E-commerce", "Web Optimization"],
+    "heroMedia": "/assets/images/project-jewelry-hero__photographer__unsplash135.webp",
+    "results": {
+      "metric1": { "label": "Conversion Rate", "value": "+165%" },
+      "metric2": { "label": "Average Order Value", "value": "+89%" },
+      "metric3": { "label": "Return Rate", "value": "-45%" }
+    },
+    "problem": "Online jewelry retailer had poor product photography leading to low conversions and high return rates.",
+    "approach": "Conducted professional product shoots with multiple angles, lifestyle shots, and optimized website presentation.",
+    "creative": "Created stunning product imagery with consistent lighting, multiple views, and lifestyle context shots.",
+    "gallery": [
+      "/assets/images/project-jewelry-1__photographer__unsplash136.webp",
+      "/assets/images/project-jewelry-2__photographer__unsplash137.webp",
+      "/assets/images/project-jewelry-3__photographer__unsplash138.webp"
+    ]
+  }
+]

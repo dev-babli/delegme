@@ -1,0 +1,46 @@
+{
+  "siteName": "Delegme",
+  "tagline": "Full-service digital creative agency.",
+  "subcopy": "From concept to execution—we handle photography, videography, web development, content creation, branding, and everything digital your business needs.",
+  "primaryCTA": "Start Your Project",
+  "secondaryCTA": "View Our Portfolio",
+  "services": [
+    "Photography & Videography",
+    "Web Design & Development",
+    "Content Writing & Strategy",
+    "Brand Identity & Design",
+    "Social Media Management",
+    "Digital Marketing Campaigns",
+    "E-commerce Solutions",
+    "UI/UX Design",
+    "SEO & Analytics",
+    "Creative Direction"
+  ],
+  "trust": [
+    "End-to-end creative solutions",
+    "In-house production team", 
+    "Results-driven approach"
+  ],
+  "process": [
+    {
+      "step": "Discover",
+      "description": "Understanding your vision, goals, and creative requirements"
+    },
+    {
+      "step": "Concept", 
+      "description": "Developing creative concepts and strategic direction"
+    },
+    {
+      "step": "Create",
+      "description": "Bringing ideas to life through design, development, and production"
+    },
+    {
+      "step": "Deliver",
+      "description": "Launching your project with precision and attention to detail"
+    },
+    {
+      "step": "Optimize",
+      "description": "Continuous improvement and performance optimization"
+    }
+  ]
+}
